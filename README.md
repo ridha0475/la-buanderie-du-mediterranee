@@ -1,3 +1,7 @@
+> ⚠️ **Dépôt déprécié.** Le site La Buanderie du Méditerranée est désormais maintenu dans
+> [ridha0475/buanderie-pro-pressing](https://github.com/ridha0475/buanderie-pro-pressing)
+> (dossier `la-buanderie/`), déployé sur Netlify. Ce dépôt n'est plus mis à jour.
+
 # vinext-starter
 
 A clean full-stack starter running on
